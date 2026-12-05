@@ -1,0 +1,15 @@
+{
+  "name": "06-zeromq",
+  "version": "1.0.0",
+  "description": "Eğitim sürecinde yapılan tüm çalışmalar, modüller ve teslim materyalleri bu depoda toplanmaktadır.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "zeromq": "^6.8.0"
+  }
+}
