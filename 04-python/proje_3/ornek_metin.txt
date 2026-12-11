@@ -1,0 +1,4 @@
+Python, ogrenmesi kolay ve guclu bir programlama dilidir. Python ile web siteleri, oyunlar ve yapay zeka uygulamalari gelistirilebilir.
+Bir drone projesinde de Python cok kullanilir! Ornegin goruntu isleme icin OpenCV, drone kontrolu icin DroneKit kullanilabilir.
+Peki neden bu kadar populer? Cunku Python kodlari okunakli ve kisadir. Ayrica Python'un cok genis bir kutuphane destegi vardir...
+Sonuc olarak Python, yeni baslayanlar icin harika bir dildir

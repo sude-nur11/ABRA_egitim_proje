@@ -1,0 +1,4 @@
+Merhaba Dünya! Bu metin, Atbash şifreleme yöntemiyle şifrelenecek.
+Türkçe karakterler de destekleniyor: ç, ğ, ı, İ, ö, ş, ü.
+BÜYÜK HARFLER büyük, küçük harfler küçük kalır; boşluklar ve noktalama (.,;:!?) değişmez.
+Rakamlar da aynen kalır: 2026.
