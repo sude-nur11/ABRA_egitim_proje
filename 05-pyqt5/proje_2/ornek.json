@@ -1,0 +1,40 @@
+{
+    "kitaplar": [
+        {
+            "isbn": "9789750719387",
+            "ad": "Sefiller",
+            "yazar": "Victor Hugo",
+            "toplam_adet": 3,
+            "mevcut_adet": 3
+        },
+        {
+            "isbn": "9789750738609",
+            "ad": "1984",
+            "yazar": "George Orwell",
+            "toplam_adet": 2,
+            "mevcut_adet": 2
+        },
+        {
+            "isbn": "9789754587708",
+            "ad": "Kurk Mantolu Madonna",
+            "yazar": "Sabahattin Ali",
+            "toplam_adet": 4,
+            "mevcut_adet": 4
+        },
+        {
+            "isbn": "9789750802942",
+            "ad": "Ince Memed",
+            "yazar": "Yasar Kemal",
+            "toplam_adet": 1,
+            "mevcut_adet": 1
+        },
+        {
+            "isbn": "9786053606174",
+            "ad": "Kucuk Prens",
+            "yazar": "Antoine de Saint-Exupery",
+            "toplam_adet": 5,
+            "mevcut_adet": 5
+        }
+    ],
+    "odunc_kayitlari": []
+}
